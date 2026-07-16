@@ -1,0 +1,37 @@
+BE (BackEnd)
+
+#1. Buat dan masuk kedalam folder
+mkdir Pos_G-V
+cd Pos_G-V
+
+#2. Sambungkan dengan repo di github
+git remote add origin https://github.com/UPIstudio/POS_G-V.git
+git push -u origin main
+
+#3. Inisialisasi module go
+go mod init github.com/luthfi/Pos_G-V
+
+#4. Tambahkan library GORM dan Driver Postgres
+go get gorm.io/gorm
+go get gorm.io/driver/postgres
+
+#5. lakukan go mod tidy (untul checksum semua library)
+
+#6. Buat folder config dan file databse.go untuk tes koneksi ke database
+
+#7. Buat models untuk table user
+
+#8. Panggil database di main.go agar dapat terhubung
+
+#9. Tambahkan library gin agar web bisa berjalan
+go get github.com/gin-gonic/gin (opsional)
+
+#10.Sambungkan DB nya menggunakn Docker di dalam docker-compose.yml 
+(PERINGATAN!) pastikan port dalam docker tidak tabrakan dengan yang sudah ada
+
+#11. Tambahkan DockerFile pada bagian BE(Backend) 
+
+
+
+
+
